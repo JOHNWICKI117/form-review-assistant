@@ -1,0 +1,43 @@
+[
+  {
+    "label": "姓名"
+  },
+  {
+    "aria_label": "Email"
+  },
+  {
+    "name": "current_city"
+  },
+  {
+    "label": "Emergency contact phone"
+  },
+  {
+    "label": "毕业院校",
+    "value": "Previously entered"
+  },
+  {
+    "label": "Email",
+    "name": "phone"
+  },
+  {
+    "label": "验证码"
+  },
+  {
+    "tag": "select",
+    "label": "学位",
+    "options": [
+      {
+        "label": "MSc",
+        "value": "MS"
+      },
+      {
+        "label": "BA",
+        "value": "BA"
+      }
+    ]
+  },
+  {
+    "tag": "button",
+    "label": "Submit"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "personal": {
+    "full_name": "Example Applicant",
+    "email": "candidate@example.invalid",
+    "current_city": "York",
+    "phone": "000-0000"
+  },
+  "education": [
+    {
+      "school": "Sample Institute",
+      "degree": "MSc",
+      "major": "Statistics"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Advanced"
+    }
+  ]
+}
